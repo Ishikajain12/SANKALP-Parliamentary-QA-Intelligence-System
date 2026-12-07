@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+data/processed/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.test-tmp/
+
+# Python virtual environment
+.venv/
+evaluation-results.json
+/rajsabha pq data/
+
+# Official source PDFs — retain locally, exclude from GitHub
+/data/raw/pdfs/
+/rajsabha pq data/
+
+# Local frontend backup files
+*.bak

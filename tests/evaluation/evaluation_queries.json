@@ -1,0 +1,12 @@
+[
+  {"query": "e-GramSwaraj", "expected_question_numbers": ["1527"], "category": "exact"},
+  {"query": "carbon neutral panchayat", "expected_question_numbers": ["1528"], "category": "exact"},
+  {"query": "How is digital governance being implemented in Panchayats?", "expected_question_numbers": ["1527"], "category": "paraphrase"},
+  {"query": "What initiatives concern carbon neutrality in Panchayats?", "expected_question_numbers": ["1528"], "category": "paraphrase"},
+  {"query": "digital services for Panchayats", "expected_question_numbers": ["1527"], "category": "conceptual"},
+  {"query": "renewable energy and carbon neutrality", "expected_question_numbers": ["1528"], "category": "conceptual"},
+  {"query": "What was the answer date?", "expected_question_numbers": ["1527"], "category": "follow-up"},
+  {"query": "Which question number was this?", "expected_question_numbers": ["1528"], "category": "follow-up"},
+  {"query": "Tell me about a completely unrelated topic xyz123.", "expected_question_numbers": [], "category": "irrelevant"},
+  {"query": "What is the weather on Mars xyz123?", "expected_question_numbers": [], "category": "irrelevant"}
+]
